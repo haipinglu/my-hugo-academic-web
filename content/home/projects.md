@@ -51,8 +51,8 @@ design:
   flip_alt_rows: false
 ---
 
-Our research advances multimodal AI technologies for healthcare and scientific discovery, resulting in high-impact publications and open-source software. Explore selected projects and their associated papers below, or [view the full list of projects](./project/) for more details.
+Explore selected projects below or [browse all projects](/project/).
 
-📄 **Publication Profiles**: [Google Scholar](http://scholar.google.com/citations?user=CArrsDMAAAAJ) | [ResearcherID](http://www.researcherid.com/rid/B-2742-2011) | [Scopus Author ID](https://www.scopus.com/authid/detail.uri?authorId=15058100700) | [Semantic Scholar](https://www.semanticscholar.org/author/Haiping-Lu/2582251)
+📄 [CV and publication list](/files/cv.pdf) · [Google Scholar](https://scholar.google.com/citations?user=CArrsDMAAAAJ&sortby=pubdate) · [ResearcherID](https://www.webofscience.com/wos/author/rid/B-2742-2011) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=15058100700) · [Semantic Scholar](https://www.semanticscholar.org/author/Haiping-Lu/2582251)
 
-🔍 Explore [publications up to Feb 2022 >](./publication/). Publications after Feb 2022 are not updated here due to time constraints. For more recent publications, view the [full list of publications](https://haipinglu.github.io/files/cv.pdf) in my CV (page 2 onward) or visit [Google Scholar](http://scholar.google.com/citations?user=CArrsDMAAAAJ&sortby=pubdate).
+🔍 [Publication archive through February 2022](/publication/)

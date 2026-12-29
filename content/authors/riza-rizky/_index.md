@@ -8,22 +8,18 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Lalu Muhammad Riza Rizky was an AI Research Engineer in the KALE group from April 2024 to November 2025.
 
 # Role/position
-role: AI Research Engineer
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: Former AI Research Engineer (2024–2025)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
 
-interests:
-- Probabilistic Machine Learning
-- Neuroimaging
-- Representation Learning
+# interests:
+# - Probabilistic Machine Learning
+# - Neuroimaging
+# - Representation Learning
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -33,7 +29,7 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Riza joined us as an AI Research Engineer (AIRE) in April 2024. He recieved his Master's degree in Artificial Intelligence from The University of Edinburgh. See [his LinkedIn page](https://www.linkedin.com/in/zarizky/) for more information.
+Riza was an AI Research Engineer in our group from April 2024 to November 2025. He received his master’s degree in Artificial Intelligence from the University of Edinburgh. See [his LinkedIn page](https://www.linkedin.com/in/zarizky/) for more information.

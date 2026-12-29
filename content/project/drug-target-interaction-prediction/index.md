@@ -1,11 +1,12 @@
 ---
-title: Drug–target interaction prediction via bilinear attention network
-summary: Advance drug discovery with interpretable bilinear attention network and domain adaptation 
+title: Drug–target interaction prediction with DrugBAN
+summary: Can models predict interactions for unfamiliar drugs and protein targets?
 tags:
 - Multimodal AI
 - AI4Health
 - AI4Science
 - Selected
+weight: 50
 date: "2023-02-01"
 
 authors:
@@ -26,10 +27,12 @@ image:
 #   icon_pack: fab
 #   name: Follow
 #   url: https://twitter.com/georgecushen
+links:
+- name: Reuse study
+  url: https://doi.org/10.1038/s42256-024-00822-w
 url_code: "https://github.com/peizhenbai/DrugBAN"
 url_pdf: "https://eprints.whiterose.ac.uk/195230/1/DrugBAN_NatMachIntell_2022.pdf"
 # url_slides: ""
-url_video: "https://www.youtube.com/embed/ieiN7-vFPDE?start=1992&end=2350"
 
 # Slides (optional).
 #   Associate this project with Markdown slides.
@@ -39,4 +42,12 @@ url_video: "https://www.youtube.com/embed/ieiN7-vFPDE?start=1992&end=2350"
 # slides: example
 ---
 
-Predicting drug–target interaction is key for drug discovery. Recent deep learning-based methods show promising performance, but two challenges remain: how to explicitly model and learn local interactions between drugs and targets for better prediction and interpretation and how to optimize generalization performance of predictions on novel drug–target pairs. Here, we present **DrugBAN**, a deep **B**ilinear **A**ttention **N**etwork (**BAN**) framework with domain adaptation to explicitly learn pairwise local interactions between drugs and targets, and adapt in response to out-of-distribution data. DrugBAN works on drug molecular graphs and target protein sequences to perform prediction, with conditional domain adversarial learning to align learned interaction representations across different distributions for better generalization on novel drug–target pairs. Experiments on three benchmark datasets under both in-domain and cross-domain settings show that DrugBAN achieves the best overall performance against five state-of-the-art baseline models. Moreover, visualizing the learned bilinear attention map provides interpretable insights from prediction results.
+A model may predict interactions accurately for familiar drugs and proteins. How well does it perform when the molecules differ from those it saw during training?
+
+**DrugBAN** represents a drug as a molecular graph and a protein as an amino acid sequence. It learns which parts of the two may interact and uses domain adaptation to improve predictions for unfamiliar pairs. In our [*Nature Machine Intelligence* paper](https://doi.org/10.1038/s42256-022-00605-1), we compared DrugBAN with five other methods on three benchmark datasets.
+
+### Independent evaluation
+
+In a 2024 [*Nature Machine Intelligence* reusability report](https://doi.org/10.1038/s42256-024-00822-w), Xu and colleagues tested DrugBAN under different data splits and extended the approach to cell line–drug responses and mutation–drug associations. They also shared their [evaluation code and data](https://github.com/vshy-dream/DrugBAN-reusability).
+
+[Watch the DrugBAN presentation](https://www.youtube.com/embed/ieiN7-vFPDE?start=1992&end=2350) or explore our work on [protein design with MapDiff](/project/inverse-protein-folding/).

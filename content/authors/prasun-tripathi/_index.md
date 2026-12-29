@@ -8,22 +8,18 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Prasun Tripathi worked on machine learning for cardiac MRI as a postdoctoral researcher in the KALE group.
 
 # Role/position
-role: Visiting Researcher
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: Former Postdoctoral Research Associate
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
 
-interests:
-- Medical Image Analysis
-- Machine Learning
-- Computer Vision
+# interests:
+# - Medical Image Analysis
+# - Machine Learning
+# - Computer Vision
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -33,9 +29,9 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Prasun commenced his role as a Visiting Researcher of our group in February 2024. Prior to this, he served as a Postdoctoral Research Associate and a Senior AI Research Engineer in our group from July 2022 to January 2024. He worked on a Wellcome Trust project for the diagnosis, prognosis, and treatment assessment of cardiovascular diseases from cardiac MRI.
+Prasun was a Postdoctoral Research Associate and Senior AI Research Engineer in our group between July 2022 and January 2024. He worked on a Wellcome Trust project using cardiac MRI to assess cardiovascular disease and treatment outcomes. He subsequently joined us as a visiting researcher.
 
-He received his Ph.D. degree in Computer Science from Indian Institute of Technology, Dhanbad, in 2022. See [his LinkedIn page](https://www.linkedin.com/in/prasun-tripathi-a20a932a/) for more information.
+He received his PhD in Computer Science from the Indian Institute of Technology (Indian School of Mines), Dhanbad, in 2022. See [his LinkedIn page](https://www.linkedin.com/in/prasun-tripathi-a20a932a/) for more information.

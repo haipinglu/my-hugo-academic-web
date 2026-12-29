@@ -42,5 +42,5 @@ links:
 - name: Link
   url: https://ieeexplore.ieee.org/abstract/document/9669515
 - name: PDF
-  url: http://staffwww.dcs.shef.ac.uk/people/H.Lu/Publications/LowBiasDTI_BIBM2021.pdf
+  url: https://eprints.whiterose.ac.uk/id/eprint/181814/1/LowBiasDTI_BIBM2021.pdf
 ---

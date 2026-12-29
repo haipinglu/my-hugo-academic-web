@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Reza Rastegari worked on graph neural networks for protein–metal binding prediction as a research intern in the KALE group.
 
 # Role/position
-role: Remote Intern
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: Former Research Intern
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -33,7 +29,7 @@ bio:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Reza is a remote intern at the University of Sheffield starting Sep 2024. He is currently working on graph neural networks for protein-metal binding prediction. See [his LinkedIn page](https://www.linkedin.com/in/smrr2001/) for more information.
+Reza joined the group as a remote intern in September 2024. He worked on graph neural networks for [protein–metal binding prediction](https://pubmed.ncbi.nlm.nih.gov/40701309/). See [his LinkedIn page](https://www.linkedin.com/in/smrr2001/) for more information.

@@ -35,7 +35,15 @@ paginate: 10
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
+# Keep template examples and superseded profiles out of public pages, search and the sitemap.
+ignoreFiles:
+  - '\.ipynb$'
+  - '.ipynb_checkpoints$'
+  - '\.Rmd$'
+  - '\.Rmarkdown$'
+  - '_cache$'
+  - '(^|/)(event/example|post/getting-started|slides/example|removed-authors)(/|$)'
+  - '(^|/)home-unused/(accomplishments|contact|demo|experience|posts|skills|tags|talks)\.md$'
 permalinks:
   event: '/talk/:slug/'
   tags: '/tag/:slug/'

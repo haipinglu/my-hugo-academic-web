@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Sokratis Kariotis studied machine learning for patient stratification and is now a Senior AI Genomics Scientist at BluMaiden Biosciences.
 
 # Role/position
-role: PhD Student (co-sup, now a Postdoctoral Scientist at BII, A*STAR)
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: PhD Student (co-supervised, now a Senior AI Genomics Scientist at BluMaiden Biosciences)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -36,4 +32,4 @@ user_groups:
 - Alumni
 ---
 
-Sokratis joined us in September 2018, working under the joint supervision of [Dennis Wang](https://profiles.imperial.ac.uk/dennis.wang) and Haiping on unsupervised machine learning of high dimensional data for patient stratification. See [his LinkedIn page](https://www.linkedin.com/in/sokratiskariotis/) for more information.
+Sokratis joined us in September 2018. [Dennis Wang](https://profiles.imperial.ac.uk/dennis.wang) and I jointly supervised his PhD on unsupervised machine learning for patient stratification using high-dimensional data. He is now a Senior AI Genomics Scientist at BluMaiden Biosciences. See [his LinkedIn page](https://www.linkedin.com/in/sokratiskariotis/) for more information.

@@ -39,9 +39,11 @@ Multilinear Subspace Learning: Dimensionality Reduction of Multidimensional Data
 <br><br>
 Emphasizing essential concepts and system-level perspectives, the authors provide a foundation for solving many of today’s most interesting and challenging problems in big multidimensional data processing. They trace the history of MSL, detail recent advances, and explore future developments and emerging applications.
 <br><br>
-The book follows a unifying MSL framework formulation to systematically derive representative MSL algorithms. It describes various applications of the algorithms, along with their pseudocode. Implementation tips help practitioners in further development, evaluation, and application. The book also provides researchers with useful theoretical information on big multidimensional data in machine learning and pattern recognition. MATLAB® source code, data, and other materials are available at http://staffwww.dcs.shef.ac.uk/people/H.Lu/MSL.html'
+The book follows a unifying MSL framework formulation to systematically derive representative MSL algorithms. It describes various applications of the algorithms, along with their pseudocode. Implementation tips help practitioners in further development, evaluation, and application. The book also provides researchers with useful theoretical information on big multidimensional data in machine learning and pattern recognition.'
 publication: '*Taylor and Francis*'
 links:
-- name: Link
-  url: http://www.crcpress.com/product/isbn/9781439857243
+- name: Book
+  url: https://doi.org/10.1201/b16252
+- name: Software and resources
+  url: /project/learn-via-tensor/
 ---

@@ -38,7 +38,7 @@ links:
 - name: Link
   url: https://doi.org/10.1016/j.patcog.2021.107964
 - name: PDF
-  url: http://staffwww.dcs.shef.ac.uk/people/H.Lu/Publications/MOSC_PR21.pdf
+  url: https://eprints.whiterose.ac.uk/id/eprint/172646/1/MOSC_PR21.pdf
 - name: Code
   url: https://bitbucket.org/Yan_Sheffield/mosc/src/master/  
 ---

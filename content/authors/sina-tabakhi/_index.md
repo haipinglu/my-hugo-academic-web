@@ -10,19 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: PhD Student
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Feature Selection for Big Data
-- Multi-omics Data Integration
+role: PhD Student (now a Postdoctoral Training Fellow at The Institute of Cancer Research)
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -32,7 +20,7 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Sina joined us in November 2021. Before joining our team, he had worked in the industry as a software engineer for five years. Sina has also developed a feature selection tool, [Universal Feature Selection Tool (UniFeat)](https://unifeat.github.io/), from his Master's work. He has started conducting research on multi-omics data integration by feature selection to obtain a deep understanding of molecular mechanisms. See [his homepage](https://sinatabakhi.github.io/) for more information.
+Sina joined us in November 2021 and completed his PhD on multimodal learning with graphs for multi-omics cancer classification. He is now a Postdoctoral Training Fellow in the [Breast Cancer Research Data Science Group](https://www.icr.ac.uk/research-and-discoveries/icr-divisions/breast-cancer-research/breast-cancer-research-data-science-group) at The Institute of Cancer Research, London. See [his homepage](https://sinatabakhi.github.io/) for more information.

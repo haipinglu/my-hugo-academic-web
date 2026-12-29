@@ -56,18 +56,14 @@ subtitle = ""
  css_class = ""
 +++
 
-<!-- **Job**: [Postdoctoral Research Associate in Machine Learning for Medical Image Analysis](https://jobs.shef.ac.uk/sap/bc/webdynpro/sap/hrrcf_a_posting_apply?ARAM=cG9zdF9pbnN0X2d1aWQ9NjFCOENGODdBOTE4NEVGMEUxMDAwMDAwQUMxRTg4NzgmY2FuZF90eXBlPUVYVA%3d%3d&sap-client=400&sap-language=EN&sap-accessibility=X&sap-ep-themeroot=%2fSAP%2fPUBLIC%2fBC%2fUR%2fuos#). *Deadline: 12th Jan 2022*. Fixed term till 31st March 2023, start as soon as possible. -->
+Our KALE (Knowledge-Aware machine LEarning) group brings together researchers in machine learning, healthcare and the sciences. We study how to combine different sources of data and expert knowledge for cancer research, protein engineering and materials discovery. We work closely with Sheffield’s [AI Research Engineering team](https://shef-aire.github.io/).
 
-<!-- **[PhD Scholarships](https://www.sheffield.ac.uk/postgraduate/phd/scholarships)**: [Faculty scholarship](https://www.sheffield.ac.uk/postgraduate/phd/scholarships/faculty), [CSC for Chinese applicants](https://www.sheffield.ac.uk/postgraduate/research/scholarships/csc), and [EPSRC DTP](https://epsrc.ukri.org/skills/students/dta/grants/). *Deadline: 5pm 26th Jan 2022*. Email me **ONE PDF** including CV, a statement on why, 1-3 papers, and transcripts *before* applying. Check the [English language requirements](https://www.sheffield.ac.uk/postgraduate/phd/apply/english-language).
-*** -->
-📩 **PhD enquiries**: Email me **ONE PDF** including your CV, a statement on why and your **source of funding**, 1-3 papers, and transcripts *before* applying. Also check the [English language](https://www.sheffield.ac.uk/postgraduate/phd/apply/english-language) requirements.
-<!-- **[PhD Scholarship](https://www.sheffield.ac.uk/postgraduate/phd/scholarships)**: [EPSRC DTP](https://epsrc.ukri.org/skills/students/dta/grants/) (*deadline: 24th March 2022*). -->
-***
-
-KALE (Knowledge-Aware machine LEarning) leverages diverse data sources and expert knowledge to advance AI and machine learning applications, focusing on *green* and *healthy* AI. Below is our July 2024 group photo; find older photos from [2023](img/group_photo_June2023.jpg), [2021](img/group_photo_Dec2021.jpg), [2020](img/group_photo_Jan2020.jpg), and [2019](img/group_photo_Oct2019.jpg). Explore profiles of current research staff, students, collaborators, and alumni below.
+📩 Interested in joining the group? Please read my [PhD enquiry guidance](#phd-enquiries).
 
 <p align="center">
-  <a href="img/group_photo_July2024.jpg">
-    <img style="height:260px; margin-right: 10px" src="img/group_photo_July2024.jpg" alt="Group photo in July 2024">
+  <a href="/img/group_photo_July2024.jpg">
+    <img style="max-width:100%; width:auto; max-height:260px; height:auto; margin:0 auto" src="/img/group_photo_July2024.jpg" alt="The KALE group in July 2024" loading="lazy">
   </a>
 </p>
+
+Group photos from [July 2024](/img/group_photo_July2024.jpg), [2023](/img/group_photo_June2023.jpg), [2021](/img/group_photo_Dec2021.jpg), [2020](/img/group_photo_Jan2020.jpg) and [2019](/img/group_photo_Oct2019.jpg).

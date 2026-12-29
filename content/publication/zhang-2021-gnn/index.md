@@ -40,5 +40,5 @@ abstract: 'Watching online videos has become more and more popular and users ten
 publication: '*International Conference on Web Search and Data Mining (WSDM)*'
 links:
 - name: PDF
-  url: http://staffwww.dcs.shef.ac.uk/people/H.Lu/Publications/GNNVideoSearch_WSDM2022.pdf
+  url: https://eprints.whiterose.ac.uk/id/eprint/181816/1/GNNVideoSearch_WSDM2022.pdf
 ---

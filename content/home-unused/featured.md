@@ -10,7 +10,7 @@ headless: true
 weight: 40
 
 title: Selected Papers
-subtitle: "[List of publications up to Feb'22>>](./publication/)"
+subtitle: "[Publication archive through February 2022](/publication/)"
 # Learn from peer reviews 
 
 content:
@@ -38,8 +38,4 @@ design:
   view: 4
 ---
 
-Profiles: [Google Scholar](http://scholar.google.com/citations?user=CArrsDMAAAAJ), [ResearcherID](http://www.researcherid.com/rid/B-2742-2011), [ScopusAuthorID](https://www.scopus.com/authid/detail.uri?authorId=15058100700), [Semantic Scholar](https://www.semanticscholar.org/author/Haiping-Lu/2582251).
-
-See an up-to-date full list of publications in my [CV](https://haipinglu.github.io/files/cv.pdf) (from page 2). Publications after Feb 2022 are not updated on this website due to lack of time.
-
-See papers selected in 2021 below. [Explore publications up to Feb 2022 **>** ](./publication/) to filter/search.
+See the [publication archive](/publication/) for papers through February 2022 or my [CV](/files/cv.pdf) and [Google Scholar profile](https://scholar.google.com/citations?user=CArrsDMAAAAJ&sortby=pubdate) for the full list.

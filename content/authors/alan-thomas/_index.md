@@ -8,22 +8,18 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Alan Thomas worked on generative AI at Sheffield from July 2023 to June 2025. He is now an MLOps Engineer at Fuzzy Labs.
 
 # Role/position
-role: AI Research Engineer & PhD Student
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: AI Research Engineer (now an MLOps Engineer at Fuzzy Labs)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
 
-interests:
-- Generative AI
-- Foundation Models 
-- Natural Language Processing
+# interests:
+# - Generative AI
+# - Foundation Models
+# - Natural Language Processing
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -33,6 +29,7 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
-Alan joined us as an AI Research Engineer (AIRE) in July 2023 and he is also pursuing his PhD in our group. He received his Master's degree in Computer Science from the University of Manchester. His research focuses on the application of generative AI and foundation models across textual, visual, audio and spatial data types.
+
+Alan was an AI Research Engineer in our group from July 2023 to June 2025. He worked on generative AI and foundation models for text, images, audio and spatial data, including the correction of historical documents. He holds a master’s degree in Computer Science from the University of Manchester and is now an [MLOps Engineer at Fuzzy Labs](https://www.fuzzylabs.ai/about-us).

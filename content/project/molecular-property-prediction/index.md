@@ -1,16 +1,18 @@
 ---
-title: Molecular property prediction via line graph transformer
+title: Molecular property prediction with Galformer
 summary: Predict molecular properties with geometry-aware line graph transformer pre-training
 
 tags:
 - Multimodal AI
 - AI4Science
-- Selected
-date: "2023-09-01"
+date: "2026-06-11"
 
 authors:
 - Peizhen Bai
 - Xianyuan Liu
+- Wenrui Fan
+- Tianyi Jiang
+- William K. Cheung
 - Haiping Lu
 
 # Optional external URL for project (replaces project detail page).
@@ -26,7 +28,8 @@ image:
 #   name: Follow
 #   url: https://twitter.com/georgecushen
 # url_code: ""
-url_pdf: "https://arxiv.org/abs/2309.00483"
+url_pdf: "https://eprints.whiterose.ac.uk/id/eprint/242638/2/Galformer_TNNLS2026.pdf"
+doi: "10.1109/TNNLS.2026.3698579"
 # url_slides: ""
 url_video: "https://www.youtube.com/embed/ieiN7-vFPDE?start=1689&end=1982"
 
@@ -38,5 +41,6 @@ url_video: "https://www.youtube.com/embed/ieiN7-vFPDE?start=1689&end=1982"
 # slides: example
 ---
 
-Molecular property prediction with deep learning has gained much attention over the past years. Owing to the scarcity of labeled molecules, there has been growing interest in self-supervised learning methods that learn generalizable molecular representations from unlabeled data. Molecules are typically treated as 2D topological graphs in modeling, but it has been discovered that their 3D geometry is of great importance in determining molecular functionalities. In this paper, we propose the Geometry-aware line graph transformer (Galformer) pre-training, a novel self-supervised learning framework that aims to enhance molecular representation learning with 2D and 3D modalities. Specifically, we first design a dual-modality line graph transformer backbone to encode the topological and geometric information of a molecule. The designed backbone incorporates effective structural encodings to capture graph structures from both modalities. Then we devise two complementary pre-training tasks at the inter and intra-modality levels. These tasks provide properly supervised information and extract discriminative 2D and 3D knowledge from unlabeled molecules. Finally, we evaluate Galformer against six state-of-the-art baselines on twelve property prediction benchmarks via downstream fine-tuning. Experimental results show that Galformer consistently outperforms all baselines on both classification and regression tasks, demonstrating its effectiveness.
+**Galformer** learns from two complementary descriptions of a molecule, its 2D connectivity and its 3D geometry. We use a geometry-aware line graph transformer and two self-supervised pretraining tasks to learn relationships within and between these representations.
 
+In our [2026 paper in *IEEE Transactions on Neural Networks and Learning Systems*](https://doi.org/10.1109/TNNLS.2026.3698579), we compared Galformer with ten baselines across 15 molecular property prediction benchmarks. The [earlier preprint](https://arxiv.org/abs/2309.00483) describes the initial study.

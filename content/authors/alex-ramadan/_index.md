@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Lecturer in Energy Materials at University of Sheffield
+role: Senior Lecturer in Energy Materials at the University of Sheffield
 
 # Organizations/Affiliations
 # organizations:
@@ -31,4 +31,4 @@ user_groups:
 - Collaborators
 ---
 
-The collaboration with Alex started in September 2024 on band gap prediction for semiconductor materials. See [her profile page](https://www.sheffield.ac.uk/mps/people/all-academic-staff/alex-ramadan) for more information.
+The collaboration with Alex started in September 2024 on band gap prediction for semiconductor materials. See [her profile page](https://sheffield.ac.uk/mps/people/all-academic-staff/alex-ramadan) for more information.

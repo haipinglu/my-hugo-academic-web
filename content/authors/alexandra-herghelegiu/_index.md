@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Alexandra Herghelegiu studied graph neural networks for biological applications at Sheffield and is now a Senior Engineer at Apple.
 
 # Role/position
-role: BSc Student (now a Software Engineer at Apple)
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: BSc Student (now a Senior Engineer at Apple)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -34,4 +30,4 @@ user_groups:
 - Alumni
 ---
 
-Alexandra was a BSc student working on graph neural networks for biological applications from 2020 to 2021 at the University of Sheffield. She finished her BSc dissertation "Improving negative sampling in graph neural networks for drug-drug interaction prediction" under Haiping's supervision in 2021, after which she joined Apple. See [her LinkedIn page](https://www.linkedin.com/in/alexandra-herghelegiu/) for more information.
+Alexandra worked on graph neural networks for biological applications at Sheffield from 2020 to 2021. She completed her BSc dissertation, *Improving negative sampling in graph neural networks for drug-drug interaction prediction*, under my supervision in 2021. She then joined Apple, where she is now a Senior Engineer. See [her LinkedIn page](https://www.linkedin.com/in/alexandra-herghelegiu/) for more information.

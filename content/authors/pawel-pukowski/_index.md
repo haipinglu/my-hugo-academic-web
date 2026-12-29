@@ -10,19 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: PhD Student
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Machine Learning Theory
-- Deep Learning
+role: PhD Graduate
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -32,7 +20,7 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Pawel joined us in November 2021. He did his BSc dissertation on hand segmentation for action recognition with Haiping. His research focuses on developing theoretical models for deep learning algorithms. See [his LinkedIn page](https://www.linkedin.com/in/pawel-pukowski-503884180/) for more information.
+Pawel joined us in November 2021 and completed his PhD on [hardness-aware learning, benchmarking and fairness](https://etheses.whiterose.ac.uk/id/eprint/38512/). He also did his BSc dissertation on hand segmentation for action recognition with Haiping. See [his LinkedIn page](https://www.linkedin.com/in/pawel-pukowski-503884180/) for more information.

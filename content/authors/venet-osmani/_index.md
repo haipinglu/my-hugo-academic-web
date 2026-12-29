@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Clinical AI and Machine Learning at Queen Mary University of Londo
+role: Professor of Clinical AI and Machine Learning at Queen Mary University of London
 
 # Organizations/Affiliations
 # organizations:

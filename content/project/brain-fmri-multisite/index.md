@@ -6,7 +6,6 @@ tags:
 - AI4Health
 - Medical Imaging
 - Interpretable Machine Learning
-- Selected
 date: "2021-06-02"
 
 authors:

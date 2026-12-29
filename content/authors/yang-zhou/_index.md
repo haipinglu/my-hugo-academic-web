@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Yang Zhou is a Professor in the School of Computer Science at Wuhan University and a former PhD student at Hong Kong Baptist University.
 
 # Role/position
-role: PhD Student (now a Senior Scientist at IHPC, A*STAR)
-
-# Organizations/Affiliations
-organizations:
-- name: Hong Kong Baptist University
-  url: ""
+role: PhD Student (now a Professor at Wuhan University)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -35,4 +31,4 @@ user_groups:
 - Alumni
 ---
 
-Yang was my second PhD student at Hong Kong and he joined in April 2015. His research focused on probabilistic models for tensor analysis and feature extraction. I left Hong Kong in 2016 and continued providing guidance remotely. He joined National University of Singapore after finishing his PhD. See [his homepage](https://yangzhou.netlify.app/) for more information.
+Yang joined my group at Hong Kong Baptist University in April 2015. His PhD research focused on probabilistic models for tensor analysis and feature extraction. I continued to supervise him remotely after moving to Sheffield in 2016. He went on to work at the National University of Singapore and A*STAR and is now a [Professor in the School of Computer Science at Wuhan University](https://yangzhou-whu.github.io/).

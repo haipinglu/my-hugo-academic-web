@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Yan Ge is a Lecturer in Data Science and Artificial Intelligence at the University of the West of Scotland, London Campus.
 
 # Role/position
-role: PhD Student (now a Lecturer in Financial Technology at University of Bristol)
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
+role: PhD Student (now a Lecturer in Data Science and Artificial Intelligence at UWS London)
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -35,4 +31,4 @@ user_groups:
 - Alumni
 ---
 
-Yan joined us in September 2017 and submitted his PhD dissertation "*Representation Learning with Motif Structures*" in June 2021. Since July 2021, he is a [Lecturer in Financial Technology](https://research-information.bris.ac.uk/en/persons/yan-ge), Department of Computer Science, University of Bristol. His research focuses on graph-based clustering and representation. See [his LinkedIn page](https://www.linkedin.com/in/yan-ge-3a5446122/) for more information.
+Yan joined us in September 2017 and submitted his PhD thesis, *Representation Learning with Motif Structures*, in June 2021. After working at University College London and the University of Bristol, he became a [Lecturer in Data Science and Artificial Intelligence at the University of the West of Scotland, London Campus](https://www.uwslondon.ac.uk/london-faculty-directory/dr-yan-ge/). His research includes [graph-based clustering](/project/mixed-order-clustering/) and representation learning.

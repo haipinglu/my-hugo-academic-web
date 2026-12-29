@@ -4,7 +4,6 @@ summary: Develop a cost-effective cardiac instability detection tool using multi
 tags:
 - Multimodal AI
 - AI4Health
-- Selected
 date: "2024-10-03"
 
 authors:
@@ -32,7 +31,7 @@ image:
 #   name: Follow
 #   url: https://twitter.com/georgecushen
 url_code: "https://github.com/Shef-AIRE/AI4Cardiothoracic-CardioVAE"
-url_pdf: "https://arxiv.org/abs/2403.13658"
+url_pdf: "https://arxiv.org/pdf/2403.13658"
 # url_slides: ""
 url_video: "https://www.youtube.com/embed/ieiN7-vFPDE?start=829&end=1130"
 

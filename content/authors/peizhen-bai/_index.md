@@ -8,9 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Peizhen Bai worked on DrugBAN and MapDiff at Sheffield and is now an Associate Principal AI Scientist at AstraZeneca.
 
 # Role/position
-role: PhD Student (now a Senior Machine Learning Scientist at AstraZeneca)
+role: PhD Student (now an Associate Principal AI Scientist at AstraZeneca)
 
 # Organizations/Affiliations
 # organizations:
@@ -35,4 +36,6 @@ user_groups:
 - Alumni
 ---
 
-Peizhen started his PhD in January 2021 and submitted his PhD dissertation "*Transferable Representation Learning for Drug Discovery*" in December 2024. He did his MSc dissertation on context-aware recommender systems with Haiping and was Haiping's first student winning the best dissertation award in the department. He works on graph representation learning models for real-world drug discovery, in collaboration with an AstraZeneca team led by Bino John. See [his LinkedIn page](https://www.linkedin.com/in/peizhen-bai/) for more information.
+Peizhen joined us in January 2021 and submitted his PhD thesis, *Transferable Representation Learning for Drug Discovery*, in December 2024. He previously worked with me on context-aware recommender systems and was my first student to win the department’s best MSc dissertation award.
+
+His PhD research included [DrugBAN](/project/drug-target-interaction-prediction/) and [MapDiff](/project/inverse-protein-folding/). He is now an Associate Principal AI Scientist at AstraZeneca. See [his LinkedIn page](https://www.linkedin.com/in/peizhen-bai/) for more information.

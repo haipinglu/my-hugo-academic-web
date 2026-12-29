@@ -1,5 +1,5 @@
 ---
-title: Publications up to Feb 2022
+title: Publication archive
 cms_exclude: true
 
 # View.
@@ -14,4 +14,5 @@ header:
   caption: ""
   image: ""
 ---
-See an up-to-date full list of publications in my [CV](https://haipinglu.github.io/files/cv.pdf) (from page 2). Publications after Feb 2022 are not included in the list below due to lack of time to update the website.
+
+This archive covers publications through February 2022. For my full publication list, see my [CV](/files/cv.pdf) or [Google Scholar profile](https://scholar.google.com/citations?user=CArrsDMAAAAJ&sortby=pubdate).

@@ -37,7 +37,5 @@ links:
 - name: Link
   url: https://dl.acm.org/doi/10.5555/2832747.2832780
 - name: PDF
-  url: https://www.ijcai.org/Proceedings/15/Papers/535.pdf
-- name: Code
-  url:  http://staffwww.dcs.shef.ac.uk/people/H.Lu/CodeData/SO_MPCA_RS.m 
+  url: https://ijcai.org/proceedings/2015/0535.pdf
 ---

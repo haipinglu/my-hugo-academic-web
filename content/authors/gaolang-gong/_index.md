@@ -8,14 +8,10 @@ authors:
 
 # Is this the primary user of the site?
 superuser: false
+summary: Gaolang Gong collaborated with Haiping Lu on domain adaptation for brain imaging across multiple sites.
 
 # Role/position
 role: Professor at Beijing Normal University
-
-# Organizations/Affiliations
-organizations:
-# - name: University of Sheffield
-  # url: ""
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -31,8 +27,7 @@ interests:
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
-user_groups:
-- Collaborators
+user_groups: []
 ---
 
-We started collaborating with Gaolang in 2019. We work on domain adaptation for brain disease diagnosis and neuroscience studies using brain imaging and other related data. See [his profile page](https://brain.bnu.edu.cn/English/Faculty/CurrentFaculty/Gzz/2b1b2b8f117e4e49aa2dc12278d15c34.htm) for more information.
+Gaolang and I collaborated on domain adaptation for [brain imaging across multiple sites](/project/brain-fmri-multisite/).

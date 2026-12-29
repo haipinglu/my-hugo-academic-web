@@ -10,20 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: AI Research Engineer
-
-# Organizations/Affiliations
-organizations:
-- name: University of Sheffield
-  url: ""
-
-# Short bio (displayed in user profile at end of posts)
-bio: 
-
-interests:
-- Machine Learning for Healthcare
-- Bioinformatics
-- Medical Imaging
+role: AI Research Engineer (now a PhD student at Imperial College London)
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -33,7 +20,7 @@ interests:
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Staff and Students
+- Alumni
 ---
 
-Jiayang joined us as an AI Research Engineer (AIRE) in March 2024. She recieved her Bachelor's and Master's degree in Physics from Imperial College London. See [her LinkedIn page](https://www.linkedin.com/in/jiayang-zhang/) for more information.
+Jiayang joined us as an AI Research Engineer in March 2024. She completed her undergraduate and master’s studies in physics at Imperial College London and returned there for a PhD in AI for biomedicine. See [her LinkedIn page](https://www.linkedin.com/in/jiayang-zhang/) for more information.
