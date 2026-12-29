@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Academic Fellow in Multimodal AI & Assistant Head of AI Research Engineering
+role: Academic Fellow in Multimodal AI & Deputy Head of AI Research Engineering
 
 # Organizations/Affiliations
 organizations:
@@ -36,4 +36,4 @@ user_groups:
 - Research Staff and Students
 ---
 
-Xianyuan is an [Academic Fellow in Multimodal AI](https://sheffield.ac.uk/cs/people/academic/xianyuan-liu) and Assistant Head of AI Research Engineering. He works on multimodal AI for scientific discovery and is the principal developer of [PyKale](/project/pykale/). He received his PhD degree in Signal and Information Processing from the University of Chinese Academy of Sciences, China, in 2023. Prior to that, he received his Bachelor’s degree in Measuring Control Technology and Instruments from Southeast University, China, in 2016. He was a visiting PhD student in our group supported by CSC from September 2019 to September 2021. See his [homepage](https://xianyuanliu.github.io/) and [LinkedIn page](https://www.linkedin.com/in/xianyuanliu/) for more information.
+Xianyuan is an [Academic Fellow in Multimodal AI](https://sheffield.ac.uk/cs/people/academic/xianyuan-liu) and Deputy Head of AI Research Engineering. He works on multimodal AI for scientific discovery and is the principal developer of [PyKale](/project/pykale/). He received his PhD degree in Signal and Information Processing from the University of Chinese Academy of Sciences, China, in 2023. Prior to that, he received his Bachelor’s degree in Measuring Control Technology and Instruments from Southeast University, China, in 2016. He was a visiting PhD student in our group supported by CSC from September 2019 to September 2021. See his [homepage](https://xianyuanliu.github.io/) and [LinkedIn page](https://www.linkedin.com/in/xianyuanliu/) for more information.
